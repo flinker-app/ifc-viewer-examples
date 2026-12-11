@@ -361,6 +361,58 @@
       "attribution": "Geonovum GeoBIM georeferencing practice dataset and original model authors. W3C Software and Document license as published in the source repository.",
       "notes": "Original IFC4X3 source imported unchanged, including its EPSG:28992 map conversion and heights. The source does not declare a vertical datum; no survey-grade terrain alignment is claimed.",
       "placementSourceUrl": "https://github.com/Geonovum/GeoBIM_Georefereren/blob/0fe0f5e89676de3d21fc3219eb5805b36e29e032/09%20Praktijktoets%20georefereren.md"
+    },
+    {
+      "id": "battery-assembly-line",
+      "name": "Battery module assembly line.glb",
+      "format": "GLB",
+      "bytes": 7468976,
+      "url": "http://localhost:5199/.tmp/export-out/robot-cell.glb",
+      "sourceUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26",
+      "license": "BSD-3-Clause and Apache-2.0",
+      "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e/LICENSE",
+      "noticeUrl": "https://viewer.flinker.app/examples/robotic-assembly-line/index.html#example-notices",
+      "attribution": "Robot models from MuJoCo Menagerie: Universal Robots UR5e and UR10e (© 2018 ROS Industrial Consortium, BSD-3-Clause), KUKA LBR iiwa 14 (© 2012-2022 Robot Locomotion Group @ CSAIL, BSD-3-Clause), FANUC CRX-5iA and Franka Research 3 (Apache-2.0). Line layout, conveyor and cell equipment by Flinker.",
+      "notes": "Flinker posed the MuJoCo Menagerie robot descriptions (MJCF and OBJ, commit 526cc49) along a procedural conveyor line with stations, part tables, pallets and safety fencing, and wrote one GLB with meshopt-compressed, quantized geometry and WebP textures."
+    },
+    {
+      "id": "battery-assembly-line-usdz",
+      "name": "Battery module assembly line.usdz",
+      "format": "USDZ",
+      "bytes": 40791511,
+      "url": "http://localhost:5199/.tmp/export-out/robot-cell.usdz",
+      "sourceUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26",
+      "license": "BSD-3-Clause and Apache-2.0",
+      "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e/LICENSE",
+      "noticeUrl": "https://viewer.flinker.app/examples/robotic-assembly-line-usd/index.html#example-notices",
+      "attribution": "Robot models from MuJoCo Menagerie: Universal Robots UR5e and UR10e (© 2018 ROS Industrial Consortium, BSD-3-Clause), KUKA LBR iiwa 14 (© 2012-2022 Robot Locomotion Group @ CSAIL, BSD-3-Clause), FANUC CRX-5iA and Franka Research 3 (Apache-2.0). Line layout, conveyor and cell equipment by Flinker.",
+      "notes": "Flinker posed the MuJoCo Menagerie robot descriptions (MJCF and OBJ, commit 526cc49) along a procedural conveyor line with stations, part tables, pallets and safety fencing, and wrote one USDZ package: a USDA layer whose parts reference shared mesh prototypes, with UsdPreviewSurface materials and PNG textures."
+    },
+    {
+      "id": "cookie-factory",
+      "name": "Cookie factory.glb",
+      "format": "GLB",
+      "bytes": 6603848,
+      "url": "http://localhost:5199/.tmp/export-out/cookie-factory.glb",
+      "sourceUrl": "https://github.com/aws-samples/aws-iot-twinmaker-samples/tree/f43414b4dce7765e412b2e6c0e6738a5b93f3663/src/workspaces/cookiefactory/scenes",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "noticeUrl": "https://viewer.flinker.app/examples/food-production-factory/index.html#example-notices",
+      "attribution": "Cookie factory from the AWS IoT TwinMaker samples by Amazon.com, Inc. or its affiliates, Apache License 2.0. Flinker assembled the sample scene into one GLB.",
+      "notes": "Flinker placed CookieFactoryEnvironment, three CookieFactoryLine, 26 CookieFactoryMixer and one CookieFactoryWaterTank model as the sample’s CookieFactory.json scene does, and wrote one GLB with meshopt-compressed, quantized geometry and WebP textures. Repeated machines share their geometry."
+    },
+    {
+      "id": "simready-warehouse",
+      "name": "SimReady warehouse.glb",
+      "format": "GLB",
+      "bytes": 86064766,
+      "url": "http://localhost:5199/.tmp/export-out/warehouse.glb.gzipped",
+      "sourceUrl": "https://huggingface.co/datasets/nvidia/PhysicalAI-SimReady-Warehouse-01",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "noticeUrl": "https://viewer.flinker.app/examples/logistics-warehouse/index.html#example-notices",
+      "attribution": "NVIDIA Physical AI SimReady Warehouse OpenUSD Dataset by NVIDIA Corporation, CC BY 4.0. Flinker converted the OpenUSD scene to one compressed GLB.",
+      "notes": "Flinker composed physical_ai_simready_warehouse_01.usd and its 784 layers with the viewer’s OpenUSD reader, including the SimReady MDL materials, left out the small hand-held props, simplified very dense meshes and wrote one GLB with meshopt-compressed, quantized geometry and WebP textures of up to 1024 px. The file is stored gzip-compressed, an 86 MB download that the page unpacks in the browser."
     }
   ],
   "samples": [
@@ -537,6 +589,34 @@
         "zurich-district"
       ],
       "presentation": "map"
+    },
+    {
+      "id": "robotic-assembly-line",
+      "assetIds": [
+        "battery-assembly-line"
+      ],
+      "presentation": "default"
+    },
+    {
+      "id": "robotic-assembly-line-usd",
+      "assetIds": [
+        "battery-assembly-line-usdz"
+      ],
+      "presentation": "default"
+    },
+    {
+      "id": "food-production-factory",
+      "assetIds": [
+        "cookie-factory"
+      ],
+      "presentation": "default"
+    },
+    {
+      "id": "logistics-warehouse",
+      "assetIds": [
+        "simready-warehouse"
+      ],
+      "presentation": "default"
     }
   ],
   "examples": [
@@ -1262,6 +1342,103 @@
       "audience": "Developer integration",
       "guideHtml": "<h2 data-example-title>Show messages in the viewer</h2>\n<p data-example-description>Choose a message type, enter your own text and preview information, success, warning, error or loading messages in the viewer.</p>\n<h2>Developer integration</h2><p>Use <code>viewer.setMessage(textOrNull, options?)</code> for project notices. Pass a string to show a message or <code>null</code> to dismiss it. These are message previews; no project data is saved or imported by this page.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>",
       "noticesHtml": "<h2>Sources and license notices</h2><p>No third-party model data is used by this example.</p>"
+    },
+    {
+      "id": "robotic-assembly-line",
+      "path": "examples/robotic-assembly-line/index.html",
+      "href": "/examples/robotic-assembly-line/index.html",
+      "title": "Check robot clearances on an assembly line",
+      "category": "Manufacturing",
+      "description": "Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.",
+      "capabilities": [
+        "Robotics",
+        "Production lines",
+        "Measurements"
+      ],
+      "formats": [
+        "GLB"
+      ],
+      "assetIds": [
+        "battery-assembly-line"
+      ],
+      "steps": [],
+      "thumbnail": "/examples/robotic-assembly-line/thumbnail.webp",
+      "audience": "BIM workflow",
+      "guideHtml": "<h2 data-example-title>Check robot clearances on an assembly line</h2>\n<p data-example-description>Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.</p>\n<h3>Try it</h3><ol><li>Click Measure on the left toolbar, then Add measurement.</li><li>Click a robot pedestal, then the safety fence behind it, to read the clearance.</li><li>Click a robot link to select it and see its name, such as a wrist or forearm.</li></ol><h2>Developer integration</h2><p>Import the GLB line with <code>viewer.add()</code>. Measuring remains an SDK control. The model is about 7.5 MB with meshopt-compressed geometry.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>\n<h3>Model notes</h3><p>Ten robots stand on five stations along a 21 m conveyor. Each robot keeps its links as separate parts, so a single link can be selected, hidden or measured. Robot names and trademarks belong to their owners; the manufacturers do not endorse this example.</p>",
+      "noticesHtml": "<h2>Sources and license notices</h2><p>Robot models from <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26\" target=\"_blank\" rel=\"noopener noreferrer\">MuJoCo Menagerie</a> by Google DeepMind and contributors. Flinker posed the robots, added the conveyor line and cell equipment, and converted the result to GLB.</p>\n<h3>Universal Robots UR5e and UR10e</h3><p>Derived from the Universal Robots description by ROS-Industrial. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>.</p><pre>Copyright 2018 ROS Industrial Consortium\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\nlist of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\nthis list of conditions and the following disclaimer in the documentation and/or\nother materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its contributors\nmay be used to endorse or promote products derived from this software without\nspecific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\nLOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON\nANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>\n<h3>KUKA LBR iiwa 14</h3><p>Derived from the Drake iiwa description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/kuka_iiwa_14\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>.</p><pre>All components of Drake are licensed under the BSD 3-Clause License\nshown below. Where noted in the source code, some portions may\nbe subject to other permissive, non-viral licenses.\n\nCopyright 2012-2022 Robot Locomotion Group @ CSAIL\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\nRedistributions of source code must retain the above copyright notice,\nthis list of conditions and the following disclaimer.  Redistributions\nin binary form must reproduce the above copyright notice, this list of\nconditions and the following disclaimer in the documentation and/or\nother materials provided with the distribution.  Neither the name of\nthe Massachusetts Institute of Technology nor the names of its\ncontributors may be used to endorse or promote products derived from\nthis software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\nHOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\nDATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>\n<h3>FANUC CRX-5iA</h3><p>Derived from FANUC's public description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/fanuc_crx5ia\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>, licensed under the <a href=\"https://www.apache.org/licenses/LICENSE-2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Apache License 2.0</a>.</p>\n<h3>Franka Research 3</h3><p>Derived from Franka Robotics' public description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/franka_fr3\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>, licensed under the <a href=\"https://www.apache.org/licenses/LICENSE-2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Apache License 2.0</a>. Its license file also carries this BSD license for parts of the description:</p><pre>Software License Agreement (BSD License)\n\n  Redistribution and use in source and binary forms, with or without\n  modification, are permitted provided that the following conditions\n  are met:\n\n   * Redistributions of source code must retain the above copyright\n     notice, this list of conditions and the following disclaimer.\n   * Redistributions in binary form must reproduce the above\n     copyright notice, this list of conditions and the following\n     disclaimer in the documentation and/or other materials provided\n     with the distribution.\n   * Neither the name of Willow Garage, Inc. nor the names of its\n     contributors may be used to endorse or promote products derived\n     from this software without specific prior written permission.\n\n  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n  \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS\n  FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE\n  COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,\n  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,\n  BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\n  LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n  CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT\n  LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN\n  ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\n  POSSIBILITY OF SUCH DAMAGE.</pre>"
+    },
+    {
+      "id": "robotic-assembly-line-usd",
+      "path": "examples/robotic-assembly-line-usd/index.html",
+      "href": "/examples/robotic-assembly-line-usd/index.html",
+      "title": "Cut through an OpenUSD robot line",
+      "category": "Manufacturing",
+      "description": "Open a battery module assembly line as an OpenUSD package and cut a section through the conveyor, robots and safety fence.",
+      "capabilities": [
+        "OpenUSD",
+        "Robotics",
+        "Sections"
+      ],
+      "formats": [
+        "USDZ"
+      ],
+      "assetIds": [
+        "battery-assembly-line-usdz"
+      ],
+      "steps": [],
+      "thumbnail": "/examples/robotic-assembly-line-usd/thumbnail.webp",
+      "audience": "BIM workflow",
+      "guideHtml": "<h2 data-example-title>Cut through an OpenUSD robot line</h2>\n<p data-example-description>Open a battery module assembly line as an OpenUSD package and cut a section through the conveyor, robots and safety fence.</p>\n<h3>Try it</h3><ol><li>Click Sections on the left toolbar, then Add clipping plane.</li><li>Click the conveyor to place a section plane on it.</li><li>Drag the plane’s arrow to cut through the robots, pedestals and safety fence.</li></ol><h2>Developer integration</h2><p>Import the USDZ package with <code>viewer.add()</code>. Sections remain an SDK control. The package is about 41 MB; robot links that repeat across stations share one mesh.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>\n<h3>Model notes</h3><p>Ten robots stand on five stations along a 21 m conveyor. Each robot keeps its links as separate parts, so a single link can be selected, hidden or measured. Robot names and trademarks belong to their owners; the manufacturers do not endorse this example. The same line is available as GLB in the robot clearance example.</p>",
+      "noticesHtml": "<h2>Sources and license notices</h2><p>Robot models from <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26\" target=\"_blank\" rel=\"noopener noreferrer\">MuJoCo Menagerie</a> by Google DeepMind and contributors. Flinker posed the robots, added the conveyor line and cell equipment, and converted the result to OpenUSD.</p>\n<h3>Universal Robots UR5e and UR10e</h3><p>Derived from the Universal Robots description by ROS-Industrial. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>.</p><pre>Copyright 2018 ROS Industrial Consortium\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\nlist of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\nthis list of conditions and the following disclaimer in the documentation and/or\nother materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its contributors\nmay be used to endorse or promote products derived from this software without\nspecific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\nLOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON\nANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>\n<h3>KUKA LBR iiwa 14</h3><p>Derived from the Drake iiwa description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/kuka_iiwa_14\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>.</p><pre>All components of Drake are licensed under the BSD 3-Clause License\nshown below. Where noted in the source code, some portions may\nbe subject to other permissive, non-viral licenses.\n\nCopyright 2012-2022 Robot Locomotion Group @ CSAIL\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\nRedistributions of source code must retain the above copyright notice,\nthis list of conditions and the following disclaimer.  Redistributions\nin binary form must reproduce the above copyright notice, this list of\nconditions and the following disclaimer in the documentation and/or\nother materials provided with the distribution.  Neither the name of\nthe Massachusetts Institute of Technology nor the names of its\ncontributors may be used to endorse or promote products derived from\nthis software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\nHOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\nDATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>\n<h3>FANUC CRX-5iA</h3><p>Derived from FANUC's public description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/fanuc_crx5ia\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>, licensed under the <a href=\"https://www.apache.org/licenses/LICENSE-2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Apache License 2.0</a>.</p>\n<h3>Franka Research 3</h3><p>Derived from Franka Robotics' public description. <a href=\"https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/franka_fr3\" target=\"_blank\" rel=\"noopener noreferrer\">Source</a>, licensed under the <a href=\"https://www.apache.org/licenses/LICENSE-2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Apache License 2.0</a>. Its license file also carries this BSD license for parts of the description:</p><pre>Software License Agreement (BSD License)\n\n  Redistribution and use in source and binary forms, with or without\n  modification, are permitted provided that the following conditions\n  are met:\n\n   * Redistributions of source code must retain the above copyright\n     notice, this list of conditions and the following disclaimer.\n   * Redistributions in binary form must reproduce the above\n     copyright notice, this list of conditions and the following\n     disclaimer in the documentation and/or other materials provided\n     with the distribution.\n   * Neither the name of Willow Garage, Inc. nor the names of its\n     contributors may be used to endorse or promote products derived\n     from this software without specific prior written permission.\n\n  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n  \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS\n  FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE\n  COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,\n  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,\n  BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\n  LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n  CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT\n  LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN\n  ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\n  POSSIBILITY OF SUCH DAMAGE.</pre>"
+    },
+    {
+      "id": "food-production-factory",
+      "path": "examples/food-production-factory/index.html",
+      "href": "/examples/food-production-factory/index.html",
+      "title": "Walk through a food factory in Realistic mode",
+      "category": "Manufacturing",
+      "description": "Switch a 176 m long cookie factory with three production lines, 26 mixers, pallet racking and loading docks to Realistic rendering with sunlight, soft shadows and reflections.",
+      "capabilities": [
+        "Production lines",
+        "Realistic rendering",
+        "Digital twins"
+      ],
+      "formats": [
+        "GLB"
+      ],
+      "assetIds": [
+        "cookie-factory"
+      ],
+      "steps": [],
+      "thumbnail": "/examples/food-production-factory/thumbnail.webp",
+      "audience": "BIM workflow",
+      "guideHtml": "<h2 data-example-title>Walk through a food factory in Realistic mode</h2>\n<p data-example-description>Switch a 176 m long cookie factory with three production lines, 26 mixers, pallet racking and loading docks to Realistic rendering with sunlight, soft shadows and reflections.</p>\n<h3>Try it</h3><ol><li>Click the View settings button at the top right.</li><li>Choose Realistic under Quality.</li><li>Zoom into a cookie line, the mixer hall or the racking, then compare with High.</li></ol><h2>Developer integration</h2><p>Import the GLB factory with <code>viewer.add()</code>. Rendering quality remains an SDK control. The factory is about 6.6 MB with 1.5 million triangles; repeated mixers and lines are instanced.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>\n<h3>Model notes</h3><p>The scene is the cookie factory from the AWS IoT TwinMaker samples, with three cookie lines, a mixer hall, pallet racking, cold storage and loading docks. Amazon does not endorse this example.</p>",
+      "noticesHtml": "<h2>Sources and license notices</h2><p><a href=\"https://github.com/aws-samples/aws-iot-twinmaker-samples/tree/f43414b4dce7765e412b2e6c0e6738a5b93f3663/src/workspaces/cookiefactory/scenes\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie factory</a> from the AWS IoT TwinMaker samples, Copyright Amazon.com, Inc. or its affiliates, licensed under the <a href=\"https://www.apache.org/licenses/LICENSE-2.0\" target=\"_blank\" rel=\"noopener noreferrer\">Apache License 2.0</a>. Flinker assembled the sample scene from its environment, line, mixer and water tank models into one GLB and re-encoded its geometry and textures. Amazon does not endorse this example.</p>"
+    },
+    {
+      "id": "logistics-warehouse",
+      "path": "examples/logistics-warehouse/index.html",
+      "href": "/examples/logistics-warehouse/index.html",
+      "title": "Open a 131 MB logistics warehouse in Realistic mode",
+      "category": "Logistics",
+      "description": "Load NVIDIA’s SimReady warehouse, with 45,000 parts, racks, pallets, forklifts and loading docks, straight from GitHub and walk through it in Realistic rendering.",
+      "capabilities": [
+        "Warehouses",
+        "Large models",
+        "Realistic rendering",
+        "OpenUSD"
+      ],
+      "formats": [
+        "GLB"
+      ],
+      "assetIds": [
+        "simready-warehouse"
+      ],
+      "steps": [],
+      "thumbnail": "/examples/logistics-warehouse/thumbnail.webp",
+      "audience": "BIM workflow",
+      "guideHtml": "<h2 data-example-title>Open a 131 MB logistics warehouse in Realistic mode</h2>\n<p data-example-description>Load NVIDIA’s SimReady warehouse, with 45,000 parts, racks, pallets, forklifts and loading docks, straight from GitHub and walk through it in Realistic rendering.</p>\n<h3>Try it</h3><ol><li>Click the View settings button at the top right.</li><li>Choose Realistic under Quality.</li><li>Zoom through a skylight or dock door into the aisles, racks and forklifts.</li></ol><h2>Developer integration</h2><p>Import the GLB warehouse with <code>viewer.add()</code>. The source OpenUSD scene spans 784 layers and 3 GB; the converted GLB is about 131 MB with 45,000 parts and more than 100 million drawn triangles, and loads as one file. It downloads gzip-compressed as 86 MB; the page unpacks it with the browser’s <code>DecompressionStream</code> before passing it to <code>viewer.add()</code>.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>\n<h3>Model notes</h3><p>The scene is the NVIDIA SimReady warehouse composed from its OpenUSD layers, with racks, pallets, forklifts, trucks and loading docks. Small hand-held props were left out, very dense meshes simplified and textures reduced to keep the download small. NVIDIA does not endorse this example.</p>",
+      "noticesHtml": "<h2>Sources and license notices</h2><p><a href=\"https://huggingface.co/datasets/nvidia/PhysicalAI-SimReady-Warehouse-01\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA Physical AI SimReady Warehouse OpenUSD Dataset</a> by NVIDIA Corporation, licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Flinker converted the OpenUSD scene to GLB, left out the small hand-held props, simplified dense meshes and re-encoded textures. NVIDIA does not endorse this example.</p>"
     }
   ]
 }
