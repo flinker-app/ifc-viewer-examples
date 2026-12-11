@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Check robot clearances on an assembly line</title>
-  <meta name="description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.">
+  <meta name="description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms, opened as GLB or OpenUSD.">
 
 <style>
 html, body { height: 100%; margin: 0; }
@@ -12,13 +12,16 @@ html, body { height: 100%; margin: 0; }
 bim-grid#ifc-viewer { display: block; position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; min-height: 0; }
 .example-ui { position: fixed; z-index: 2; box-sizing: border-box; color: #253041; font: 12px/1.4 system-ui, sans-serif; }
 .example-ui.example-task { right: 10px; bottom: 64px; width: 224px; max-width: calc(100vw - 64px); display: grid; gap: 6px; padding: 10px; background: #fff; border: 1px solid #dfe3e8; border-radius: 4px; box-shadow: 0 1px 5px #14203310; }
-.example-ui :is(h2, p) { margin: 0; }
+.example-ui :is(h2, p, fieldset) { margin: 0; }
 .example-ui h2 { font-size: 13px; line-height: 1.3; font-weight: 650; }
 .example-ui p { color: #5a6575; }
+.example-ui fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; min-width: 0; padding: 0; border: 0; }
+.example-ui legend { margin-bottom: 4px; font-weight: 600; }
 .example-ui button { box-sizing: border-box; min-width: 0; max-width: 100%; font: inherit; padding: 5px 7px; border: 1px solid #cbd2dc; border-radius: 3px; background: #fff; color: #253041; cursor: pointer; }
 .example-ui button:hover { background: #f3f6fa; }
+.example-ui button[aria-pressed=true] { border-color: #3568ba; background: #edf4ff; color: #174788; }
 .example-ui button:focus-visible { outline: 2px solid #3568ba; outline-offset: 2px; }
-.example-ui [hidden] { display: none; }
+.example-ui :disabled { cursor: default; opacity: .55; }
 .example-ui.example-credit { right: 8px; bottom: 32px; width: max-content; max-width: calc(100vw - 64px); padding: 2px 5px; background: #ffffffdf; border-radius: 2px; font-size: 9px; text-align: right; overflow-wrap: anywhere; }
 .example-ui.example-credit a { color: #566171; }
 @media (max-width: 600px) {
@@ -30,29 +33,32 @@ bim-grid#ifc-viewer { display: block; position: absolute; inset: 0; width: 100%;
   <link rel="canonical" href="https://viewer.flinker.app/examples/robotic-assembly-line/index.html">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="Check robot clearances on an assembly line">
-  <meta property="og:description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.">
+  <meta property="og:description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms, opened as GLB or OpenUSD.">
   <meta property="og:url" content="https://viewer.flinker.app/examples/robotic-assembly-line/index.html"><meta property="og:type" content="article">
   <meta property="og:site_name" content="Flinker IFC Viewer"><meta property="og:image" content="https://viewer.flinker.app/examples/robotic-assembly-line/thumbnail.webp">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Check robot clearances on an assembly line">
-  <meta name="twitter:description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms."><meta name="twitter:image" content="https://viewer.flinker.app/examples/robotic-assembly-line/thumbnail.webp">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Check robot clearances on an assembly line","description":"Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.","url":"https://viewer.flinker.app/examples/robotic-assembly-line/index.html","mainEntityOfPage":"https://viewer.flinker.app/examples/robotic-assembly-line/index.html","image":"https://viewer.flinker.app/examples/robotic-assembly-line/thumbnail.webp","inLanguage":"en","author":{"@type":"Organization","name":"Flinker","url":"https://www.flinker.app/"}}</script>
+  <meta name="twitter:description" content="Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms, opened as GLB or OpenUSD."><meta name="twitter:image" content="https://viewer.flinker.app/examples/robotic-assembly-line/thumbnail.webp">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Check robot clearances on an assembly line","description":"Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms, opened as GLB or OpenUSD.","url":"https://viewer.flinker.app/examples/robotic-assembly-line/index.html","mainEntityOfPage":"https://viewer.flinker.app/examples/robotic-assembly-line/index.html","image":"https://viewer.flinker.app/examples/robotic-assembly-line/thumbnail.webp","inLanguage":"en","author":{"@type":"Organization","name":"Flinker","url":"https://www.flinker.app/"}}</script>
   <!-- generated:example-seo:end -->
 <script type="application/json" id="example-data">
 {
   "category": "Manufacturing",
   "formats": [
-    "GLB"
+    "GLB",
+    "USDZ"
   ],
   "capabilities": [
     "Robotics",
     "Production lines",
-    "Measurements"
+    "Measurements",
+    "OpenUSD"
   ],
   "audience": "BIM workflow",
   "order": 29,
   "viewer": {
     "assetIds": [
-      "battery-assembly-line"
+      "battery-assembly-line",
+      "battery-assembly-line-usdz"
     ],
     "presentation": "default"
   },
@@ -62,13 +68,28 @@ bim-grid#ifc-viewer { display: block; position: absolute; inset: 0; width: 100%;
       "name": "Battery module assembly line.glb",
       "format": "GLB",
       "bytes": 7468976,
-      "url": "http://localhost:5199/.tmp/export-out/robot-cell.glb",
+      "url": "https://raw.githubusercontent.com/flinker-app/ifc-sample-files/9849334293770f14c6f214a46d22f8f0a135c0bb/Battery_Module_Assembly_Line/Battery%20module%20assembly%20line.glb",
+      "sha256": "7370b6cec92292057f78a0cbf771ccf6be7d76fb62238a6e4ee43182a3bf85c8",
       "sourceUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26",
       "license": "BSD-3-Clause and Apache-2.0",
       "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e/LICENSE",
       "noticeUrl": "https://viewer.flinker.app/examples/robotic-assembly-line/index.html#example-notices",
       "attribution": "Robot models from MuJoCo Menagerie: Universal Robots UR5e and UR10e (© 2018 ROS Industrial Consortium, BSD-3-Clause), KUKA LBR iiwa 14 (© 2012-2022 Robot Locomotion Group @ CSAIL, BSD-3-Clause), FANUC CRX-5iA and Franka Research 3 (Apache-2.0). Line layout, conveyor and cell equipment by Flinker.",
       "notes": "Flinker posed the MuJoCo Menagerie robot descriptions (MJCF and OBJ, commit 526cc49) along a procedural conveyor line with stations, part tables, pallets and safety fencing, and wrote one GLB with meshopt-compressed, quantized geometry and WebP textures."
+    },
+    {
+      "id": "battery-assembly-line-usdz",
+      "name": "Battery module assembly line.usdz",
+      "format": "USDZ",
+      "bytes": 40791511,
+      "url": "https://raw.githubusercontent.com/flinker-app/ifc-sample-files/9849334293770f14c6f214a46d22f8f0a135c0bb/Battery_Module_Assembly_Line/Battery%20module%20assembly%20line.usdz",
+      "sha256": "9910dd4480f37e5d65656e1e0535e90e9ea844d73f61382528458390dd39befa",
+      "sourceUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26",
+      "license": "BSD-3-Clause and Apache-2.0",
+      "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e/LICENSE",
+      "noticeUrl": "https://viewer.flinker.app/examples/robotic-assembly-line/index.html#example-notices",
+      "attribution": "Robot models from MuJoCo Menagerie: Universal Robots UR5e and UR10e (© 2018 ROS Industrial Consortium, BSD-3-Clause), KUKA LBR iiwa 14 (© 2012-2022 Robot Locomotion Group @ CSAIL, BSD-3-Clause), FANUC CRX-5iA and Franka Research 3 (Apache-2.0). Line layout, conveyor and cell equipment by Flinker.",
+      "notes": "Flinker posed the MuJoCo Menagerie robot descriptions (MJCF and OBJ, commit 526cc49) along a procedural conveyor line with stations, part tables, pallets and safety fencing, and wrote one USDZ package: a USDA layer whose parts reference shared mesh prototypes, with UsdPreviewSurface materials and PNG textures."
     }
   ]
 }
@@ -79,17 +100,21 @@ bim-grid#ifc-viewer { display: block; position: absolute; inset: 0; width: 100%;
 <aside class="example-ui example-task" aria-label="Measure a robot clearance">
 <h2>Measure a robot clearance</h2>
 <p>Click <strong>Measure</strong> on the left toolbar, then <strong>Add measurement</strong>. Click a robot pedestal, then the safety fence behind it, to read the clearance.</p>
-<button id="sample-retry" type="button" hidden>Retry sample</button>
+<fieldset id="format-controls" disabled>
+  <legend>Model format</legend>
+  <button type="button" data-asset="battery-assembly-line" aria-pressed="false">GLB</button>
+  <button type="button" data-asset="battery-assembly-line-usdz" aria-pressed="false">OpenUSD</button>
+</fieldset>
 </aside>
 <div class="example-ui example-credit" aria-label="Sample source and license"><a href="https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26" target="_blank" rel="noopener noreferrer">MuJoCo Menagerie</a> · BSD-3-Clause and Apache-2.0</div>
 <template id="example-guide">
 <h2 data-example-title>Check robot clearances on an assembly line</h2>
-<p data-example-description>Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms.</p>
-<h3>Try it</h3><ol><li>Click Measure on the left toolbar, then Add measurement.</li><li>Click a robot pedestal, then the safety fence behind it, to read the clearance.</li><li>Click a robot link to select it and see its name, such as a wrist or forearm.</li></ol><h2>Developer integration</h2><p>Import the GLB line with <code>viewer.add()</code>. Measuring remains an SDK control. The model is about 7.5 MB with meshopt-compressed geometry.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>
+<p data-example-description>Measure the clearance between collaborative robots and the safety fence on a battery module assembly line with UR, KUKA, FANUC and Franka arms, opened as GLB or OpenUSD.</p>
+<h3>Try it</h3><ol><li>Click Measure on the left toolbar, then Add measurement.</li><li>Click a robot pedestal, then the safety fence behind it, to read the clearance.</li><li>Click a robot link to select it and see its name, such as a wrist or forearm.</li><li>Under Model format, choose OpenUSD to open the same line from its USDZ package.</li></ol><h2>Developer integration</h2><p>Import the GLB or the USDZ line with <code>viewer.add()</code>; switching formats awaits <code>viewer.clear()</code> first. Measuring remains an SDK control. The GLB is about 7.5 MB with meshopt-compressed geometry. The USDZ package is about 41 MB; robot links that repeat across stations share one mesh.</p><p>Copy this folder and serve it over HTTP, for example <code>python -m http.server 8080</code>. Open <code>http://localhost:8080/</code>; the SDK and sample downloads require internet access.</p>
 <h3>Model notes</h3><p>Ten robots stand on five stations along a 21 m conveyor. Each robot keeps its links as separate parts, so a single link can be selected, hidden or measured. Robot names and trademarks belong to their owners; the manufacturers do not endorse this example.</p>
 </template>
 <template id="example-notices">
-<h2>Sources and license notices</h2><p>Robot models from <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26" target="_blank" rel="noopener noreferrer">MuJoCo Menagerie</a> by Google DeepMind and contributors. Flinker posed the robots, added the conveyor line and cell equipment, and converted the result to GLB.</p>
+<h2>Sources and license notices</h2><p>Robot models from <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26" target="_blank" rel="noopener noreferrer">MuJoCo Menagerie</a> by Google DeepMind and contributors. Flinker posed the robots, added the conveyor line and cell equipment, and converted the result to GLB and OpenUSD.</p>
 <h3>Universal Robots UR5e and UR10e</h3><p>Derived from the Universal Robots description by ROS-Industrial. <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/universal_robots_ur10e" target="_blank" rel="noopener noreferrer">Source</a>.</p><pre>Copyright 2018 ROS Industrial Consortium
 
 Redistribution and use in source and binary forms, with or without modification,
@@ -244,37 +269,36 @@ const { assets } = JSON.parse(document.getElementById("example-data").textConten
 
 const viewer = new Viewer('#ifc-viewer');
 window.exampleViewer = viewer;
-document.body.dataset.exampleState = 'loading';
-const imported = new Set();
-const retry = document.querySelector('#sample-retry');
+const controls = document.getElementById('format-controls');
+const formatButtons = [...controls.querySelectorAll('[data-asset]')];
 let running = false;
-async function load() {
+// Both files hold the same line in the same place, so one replaces the other instead of overlapping it.
+async function load(asset) {
     if (running)
         return;
     running = true;
-    retry.hidden = true;
+    controls.disabled = true;
     document.body.dataset.exampleState = 'loading';
     try {
         await viewer.ready;
-        for (const asset of assets) {
-            if (imported.has(asset.id))
-                continue;
-            await loadExampleFile(asset.name, asset.url, blob => viewer.add(asset.name, blob), asset.bytes);
-            imported.add(asset.id);
-        }
+        await viewer.clear();
+        for (const button of formatButtons)
+            button.setAttribute('aria-pressed', String(button.dataset.asset === asset.id));
+        await loadExampleFile(asset.name, asset.url, blob => viewer.add(asset.name, blob), asset.bytes);
         document.body.dataset.exampleState = 'loaded';
     }
     catch (error) {
         document.body.dataset.exampleState = 'error';
         await viewer.setMessage(error instanceof Error ? error.message : String(error), { type: 'error' });
-        retry.hidden = false;
     }
     finally {
+        controls.disabled = false;
         running = false;
     }
 }
-retry.addEventListener('click', () => { void load(); });
-void load();
+for (const button of formatButtons)
+    button.addEventListener('click', () => { void load(assets.find(asset => asset.id === button.dataset.asset)); });
+void load(assets[0]);
   </script>
 </body>
 </html>
