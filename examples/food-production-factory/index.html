@@ -93,7 +93,7 @@ bim-grid#ifc-viewer { display: block; position: absolute; inset: 0; width: 100%;
 <h2>Sources and license notices</h2><p><a href="https://github.com/aws-samples/aws-iot-twinmaker-samples/tree/f43414b4dce7765e412b2e6c0e6738a5b93f3663/src/workspaces/cookiefactory/scenes" target="_blank" rel="noopener noreferrer">Cookie factory</a> from the AWS IoT TwinMaker samples, Copyright Amazon.com, Inc. or its affiliates, licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache License 2.0</a>. Flinker assembled the sample scene from its environment, line, mixer and water tank models into one GLB and re-encoded its geometry and textures. Amazon does not endorse this example.</p>
 </template>
 <script type="module">
-import { Viewer } from "https://cdn.flinker.app/ifc-viewer/v4.0.28/ifc-viewer.es.js";
+import { Viewer } from "https://cdn.flinker.app/ifc-viewer/v4.1.0/ifc-viewer.es.js";
 // Example-only download feedback. All file parsing remains in the published SDK.
 async function loadExampleFile(name, url, load = blob => viewer.add(name, blob), size = 0) {
     const show = stage => viewer.setMessage(name + ': ' + stage, { type: 'loading' });
